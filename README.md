@@ -4,7 +4,7 @@
 
 ![Demo](docs/demo.gif)
 
-**Live demo:** https://sharpermetrics-wq.github.io/quick-fix-receipt/
+**Live demo:** https://cj-builds-ai.github.io/quick-fix-receipt/
 
 Enter the estimate and the actual time, the files touched, the dependencies installed and the side quests. Download the receipt as a PNG and share it.
 
